@@ -2,7 +2,6 @@ version: "1"
 rules:
   - base: master
     upstream: modmail-dev:master
-    mergeMethod: hardreset
-  - base: development
-    upstream: modmail-dev:development
-    mergeMethod: hardreset
+    mergeMethod: rebase
+label: "type: upstream merge"
+conflictLabel: "status: merge conflict"

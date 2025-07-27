@@ -222,6 +222,9 @@ class ConfigManager:
         "discord_log_level": "INFO",
         # data collection
         "data_collection": True,
+        # file server
+        "rumia_api_key": None,
+        "rumia_url": None,
     }
 
     colors = {
